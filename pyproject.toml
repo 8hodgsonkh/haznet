@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "haznet"
+version = "1.0.0"
+description = "HazNet — Advanced Linux Network Performance Tuning Tool"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [{name = "Hazza"}]
+keywords = ["network", "tuning", "performance", "latency", "ethtool", "sysctl", "haznet"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Operating System :: POSIX :: Linux",
+    "Environment :: Console :: Curses",
+    "Environment :: X11 Applications :: Qt",
+    "Topic :: System :: Networking",
+    "Intended Audience :: System Administrators",
+    "Intended Audience :: End Users/Desktop",
+]
+dependencies = [
+    "PyQt6>=6.5",
+]
+
+[project.scripts]
+haznet = "haznet.main:main"
+haznet-gui = "haznet.gui:main"
+
+[tool.setuptools.packages.find]
+include = ["haznet*"]

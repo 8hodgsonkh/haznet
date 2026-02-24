@@ -1,0 +1,12 @@
+[Desktop Entry]
+Name=HazNet
+Comment=Advanced Network Performance Tuner by Hazza
+GenericName=Network Tuner
+Exec=haznet-gui
+Terminal=false
+Type=Application
+Icon=haznet
+Categories=System;Settings;Network;
+Keywords=network;tuning;performance;latency;ethernet;sysctl;ethtool;haznet;
+StartupNotify=true
+X-KDE-SubstituteUID=false

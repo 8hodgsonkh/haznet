@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3498db"/>
+      <stop offset="100%" stop-color="#2471a3"/>
+    </linearGradient>
+  </defs>
+  <!-- Background circle -->
+  <circle cx="64" cy="64" r="60" fill="url(#bg)" stroke="#1a5276" stroke-width="2"/>
+  <!-- Network icon - three connected nodes -->
+  <!-- Center node -->
+  <circle cx="64" cy="52" r="10" fill="#ecf0f1" stroke="#2c3e50" stroke-width="2"/>
+  <!-- Left node -->
+  <circle cx="36" cy="84" r="8" fill="#ecf0f1" stroke="#2c3e50" stroke-width="2"/>
+  <!-- Right node -->
+  <circle cx="92" cy="84" r="8" fill="#ecf0f1" stroke="#2c3e50" stroke-width="2"/>
+  <!-- Connections -->
+  <line x1="57" y1="60" x2="41" y2="78" stroke="#ecf0f1" stroke-width="3" stroke-linecap="round"/>
+  <line x1="71" y1="60" x2="87" y2="78" stroke="#ecf0f1" stroke-width="3" stroke-linecap="round"/>
+  <line x1="44" y1="84" x2="84" y2="84" stroke="#ecf0f1" stroke-width="3" stroke-linecap="round"/>
+  <!-- Tuning wrench overlay -->
+  <g transform="translate(80,28) rotate(45)" opacity="0.9">
+    <rect x="-3" y="-12" width="6" height="20" rx="2" fill="#f39c12" stroke="#d68910" stroke-width="1"/>
+    <circle cx="0" cy="-14" r="6" fill="none" stroke="#f39c12" stroke-width="3"/>
+  </g>
+  <!-- Signal waves from center node -->
+  <path d="M 50 40 Q 44 32, 50 24" fill="none" stroke="#85c1e9" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+  <path d="M 78 40 Q 84 32, 78 24" fill="none" stroke="#85c1e9" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+</svg>
